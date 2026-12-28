@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>양준영 이력서 · Product Manager</title>
+<style>
+:root{color-scheme:light;--ink:#1c1c1e;--sub:#54545a;--line:#d9d9de;--p:#3e31c9;--pl:#eeecff}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",system-ui,sans-serif;font-size:16px;line-height:1.68;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3,h4,p,ul,ol,dl,dd,table{margin:0}
+.page{max-width:960px;margin:0 auto;padding:36px 32px 80px}
+a{color:var(--p);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--p);outline-offset:3px}
+
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 32px}
+h1{font-size:38px;line-height:1.2;letter-spacing:-.04em}
+.role{font-size:18px;font-weight:700;color:var(--p)}
+.dir{font-size:21px;line-height:1.5;letter-spacing:-.03em;font-weight:700;margin-top:22px}
+.dir+p{margin-top:8px}
+.span{display:flex;margin-top:22px;gap:3px}
+.span div{background:var(--pl);padding:10px 14px;min-width:0}
+.span div:last-child{background:var(--p);color:#fff}
+.span b{display:block;font-size:19px;line-height:1.35}
+.span span{display:block;font-size:14.5px;line-height:1.5}
+.note{font-size:14.5px;color:var(--sub);margin-top:8px}
+
+h2{font-size:22px;line-height:1.4;letter-spacing:-.03em;margin-top:44px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.wins{list-style:none;padding:0}
+.wins li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2px 28px;padding:13px 0;border-bottom:1px solid var(--line)}
+.wins b{font-size:17px;line-height:1.55}
+
+table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.6}
+.t{margin-top:12px}
+th,td{text-align:left;vertical-align:top;padding:9px 16px 9px 0;border-bottom:1px solid var(--line)}
+thead th{font-size:14.5px;color:var(--sub);border-bottom:1px solid var(--ink)}
+tbody th{font-weight:700}
+
+.job{padding:34px 0 30px;border-bottom:1px solid var(--line)}
+.jh{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 24px;align-items:baseline}
+h3{font-size:22px;line-height:1.4;letter-spacing:-.03em}
+.when{font-weight:700;font-size:15.5px}
+.pos,.meta{color:var(--sub)}
+.meta{font-size:15px}
+.lead{margin-top:8px}
+.case{margin-top:28px}
+h4{font-size:18px;line-height:1.5;letter-spacing:-.02em}
+.case dl{margin-top:6px}
+.case dl>div{display:grid;grid-template-columns:88px minmax(0,1fr);gap:0 16px;padding:4px 0}
+.case dt{font-weight:700;color:var(--p);font-size:15px;line-height:1.8}
+.case .res dd{font-weight:700}
+.go{margin-top:6px;font-size:15px}
+.more{padding-left:1.15em;margin-top:6px}
+.more li{margin-top:7px}
+.more li::marker{color:var(--p)}
+.job>.more{margin-top:16px}
+.small{padding:16px 0}
+.small h3{font-size:18px}
+
+@media (max-width:680px){
+  .page{padding:26px 20px 56px}
+  .jh,.wins li{grid-template-columns:minmax(0,1fr)}
+  .dir{font-size:19px}
+  .span{flex-direction:column}
+  .span div{flex:none!important}
+  .case dl>div{grid-template-columns:minmax(0,1fr);padding:5px 0}
+  .go a{display:inline-block;padding:6px 0}
+  .t,.t tbody,.t tr,.t th,.t td{display:block}
+  .t thead{display:none}
+  .t tr{padding:10px 0;border-bottom:1px solid var(--line)}
+  .t th,.t td{border:0;padding:1px 0}
+  .t tbody th{font-size:16.5px}
+  .t td[data-l]::before{content:attr(data-l) " ";color:var(--sub);font-size:14px}
+}
+
+@page{size:A4;margin:14mm 15mm}
+@media print{
+  body{font-size:10pt;line-height:1.5}
+  .page{max-width:none;padding:0}
+  .span div{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .page{padding-top:10pt}
+  h1{font-size:23pt}
+  .role{font-size:12pt}
+  .note,.meta,.span span,.case dt,thead th{font-size:9pt}
+  .dir{font-size:13pt;margin-top:10pt}
+  .span{margin-top:10pt}
+  .span div{padding:5pt 8pt}
+  .span b{font-size:12pt}
+  .wins b{font-size:10.6pt}
+  .wins li{padding:6pt 0}
+  table{font-size:9.5pt}
+  th,td{padding:4pt 10pt 4pt 0}
+  h2{font-size:13.5pt;margin-top:16pt;padding-bottom:3pt}
+  .t{margin-top:6pt}
+  .job{padding:13pt 0 11pt}
+  h3{font-size:13pt}
+  h4{font-size:11pt}
+  .when{font-size:10pt}
+  .case{margin-top:11pt}
+  .case dl{margin-top:2pt}
+  .case dl>div{grid-template-columns:54pt minmax(0,1fr);gap:0 8pt;padding:1.2pt 0}
+  .more li{margin-top:3pt}
+  .small{padding:7pt 0}
+  .small h3{font-size:11pt}
+  .go{display:none}
+  h2,h3,h4,.jh,.pos,.meta,.lead{break-after:avoid;page-break-after:avoid}
+  .case dl>div,.wins li,.more li,tr,.small,.span{break-inside:avoid;page-break-inside:avoid}
+  p,li,dd{orphans:2;widows:2}
+  a{color:var(--ink);text-decoration:none}
+}
+</style>
+</head>
+<body>
+
+<main class="page">
+<header>
+  <div class="top">
+    <div><h1>양준영</h1><p class="role">Product Manager</p></div>
+    <p><a href="mailto:redstar1492@gmail.com">redstar1492@gmail.com</a><br><a href="../portfolio/index.html">포트폴리오 보기</a></p>
+  </div>
+  <p class="dir">세무·회계 실무에서 출발해, 신고와 정산처럼 틀리면 안 되는 업무를 제품으로 만들어 왔습니다.</p>
+  <p>회계법인용 세무 콘솔, 외식업 매출관리, 소상공인 회계와 상권분석, 클라우드 ERP의 정산을 기획했습니다. 업무 규칙과 예외를 정하고, 개발팀·현업과 범위를 맞춰 출시와 운영까지 이어 왔습니다.</p>
+  <div class="span" role="group" aria-label="경력 구성, 총 15년 2개월">
+    <div style="flex:66"><b>5년 6개월</b><span>세무·회계 실무<br>2011.05 – 2016.12</span></div>
+    <div style="flex:116"><b>9년 8개월</b><span>서비스기획과 PM<br>2017.04 – 2026.11</span></div>
+  </div>
+  <p class="note">총 경력 15년 2개월입니다. 공백을 빼고, 두 회사가 겹치는 2025.08은 한 번만 셌습니다. 9년 8개월에는 서비스기획자로 일하며 PM을 병행한 기간이 들어 있습니다.</p>
+</header>
+
+<section>
+  <h2>주요 성과</h2>
+  <ul class="wins">
+    <li><b>재계산이 빠진 세무신고를 접수 전에 걸러 내는 검증 배포</b><div>회계법인의 검토 부담을 줄이기 위한 기능입니다. 비즈넵 브릭스웍스, 2026.07</div></li>
+    <li><b>홈택스 전자신고 대기열 운영 적용</b><div>앞 신고를 기다리지 않고 다음 신고를 등록합니다. 비즈넵 브릭스웍스, 2026.07 – 2026.09</div></li>
+    <li><b>연말정산 기능을 새로 만들어 실제 신고에 적용</b><div>신고 기한에 맞췄고, 일부 예외는 더존과 병행했습니다. 비즈넵 케어프로</div></li>
+    <li><b>설치 없는 매출 수집을 제안해 서비스 정식 오픈</b><div>배달 3사 실제 매출과 대조하는 기준도 세웠습니다. 차별화장부 1.0, 2024.12 – 2025.08</div></li>
+    <li><b>정산 파일 직접 비교를 업로드 기반 자동 검증으로 전환</b><div>검증부터 월 마감까지 업무 흐름을 연결했습니다. 더존비즈온 WEHAGO, 2019.01 – 2020.06</div></li>
+  </ul>
+</section>
+
+<section>
+  <h2>맡은 제품</h2>
+  <table class="t">
+    <thead><tr><th>제품</th><th>쓰는 사람</th><th>맡은 단계</th><th>시기</th></tr></thead>
+    <tbody>
+      <tr><th>브릭스웍스, 경정청구 콘솔</th><td data-l="쓰는 사람">회계법인</td><td data-l="맡은 단계">운영 중인 제품의 오류 정리와 기능 개선</td><td data-l="시기">2026.05부터</td></tr>
+      <tr><th>케어프로, 급여·원천세·연말정산 콘솔</th><td data-l="쓰는 사람">회계법인 기장 담당자</td><td data-l="맡은 단계">원천세 구조 개선, 연말정산 신규 구축</td><td data-l="시기">2025.08 – 2026.05</td></tr>
+      <tr><th>차별화장부 1.0, 매출관리</th><td data-l="쓰는 사람">외식업 소상공인</td><td data-l="맡은 단계">수집 방식 전환, 정식 오픈</td><td data-l="시기">2024.12 – 2025.08</td></tr>
+      <tr><th>자동장부, Sogul, 매장 실적관리</th><td data-l="쓰는 사람">소상공인, 예비 창업자, 투자자</td><td data-l="맡은 단계">기획, 출시, 운영</td><td data-l="시기">2022.03 – 2024.04</td></tr>
+      <tr><th>WEHAGO, 정산·부가세·급여</th><td data-l="쓰는 사람">정산 관리자, 세무·회계 담당자</td><td data-l="맡은 단계">정산 프로그램 설계, 설치형 업무의 클라우드 전환</td><td data-l="시기">2017.04 – 2020.06</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>경력</h2>
+
+  <article class="job" id="gnt">
+    <div class="jh"><h3>지엔터프라이즈㈜ 비즈넵</h3><p class="when">2025.08 – 2026.11 (1년 4개월)</p></div>
+    <p class="pos">PM. 기장팀 케어프로 → 환급제품팀 브릭스웍스(2026.05부터)</p>
+    <p class="lead">회계법인이 신고 실무를 처리하는 세무 콘솔 두 개를 맡았습니다. 요구사항 협의부터 개발, QA, 배포까지 2주 스프린트로 일정과 릴리즈를 관리했습니다.</p>
+
+    <section class="case">
+      <h4>세무신고 재계산 누락 검증</h4>
+      <p class="meta">브릭스웍스, 2026.07, 2주, 배포 완료</p>
+      <dl>
+        <div><dt>맥락</dt><dd>앞 단계 값을 고친 뒤 재계산을 빠뜨리면 신고 금액이 맞지 않을 수 있어, 회계법인에 검토 부담이 있었습니다.</dd></div>
+        <div><dt>역할·판단</dt><dd>신고·마감을 누르는 시점에 시스템이 재계산 여부를 검사하도록 검증 조건과 안내 흐름을 기획했습니다.</dd></div>
+        <div><dt>협업</dt><dd>회계법인 팀장단 주간 미팅에서 현장 불편을 듣고, 개발팀과 2주 범위로 진행했습니다.</dd></div>
+        <div class="res"><dt>결과</dt><dd>재계산이 빠진 건을 신고·마감 전에 알려 주고, 전체 재계산을 바로 실행해 바로잡게 했습니다.</dd></div>
+      </dl>
+      <p class="go"><a href="../portfolio/index.html#case-1">재계산 누락 검증 사례 보기</a></p>
+    </section>
+
+    <section class="case">
+      <h4>홈택스 전자신고 대기열</h4>
+      <p class="meta">브릭스웍스, 2026.07 – 2026.09, 운영 적용</p>
+      <dl>
+        <div><dt>맥락</dt><dd>홈택스는 계정당 1건만 접속됩니다. 여러 담당자가 같은 계정을 쓰면 신고가 충돌하고, 두 번 제출될 위험이 있었습니다.</dd></div>
+        <div><dt>역할·판단</dt><dd>중복 제출이 기다리는 불편보다 크다고 봤습니다. 같은 계정은 순서대로, 다른 계정은 동시에 처리하고, 응답이 불명확하면 담당자가 확인한 뒤 해제하는 기준을 설계했습니다.</dd></div>
+        <div><dt>협업</dt><dd>백엔드 2명, 프론트엔드 1명</dd></div>
+        <div class="res"><dt>결과</dt><dd>앞 신고가 끝나기를 기다리지 않고 다음 신고를 등록하는 방식으로 운영에 적용했습니다.</dd></div>
+      </dl>
+      <p class="go"><a href="../portfolio/index.html#case-2">전자신고 대기열 사례 보기</a></p>
+    </section>
+
+    <section class="case">
+      <h4>원천세 신고 자동화</h4>
+      <p class="meta">케어프로, 기장팀 소속 기간 2025.08 – 2026.05</p>
+      <dl>
+        <div><dt>맥락</dt><dd>고객이 앱에 올린 자료를 담당자가 콘솔에 다시 입력했습니다. 소득이 속한 달과 지급한 달은 한 값으로 관리됐습니다.</dd></div>
+        <div><dt>역할·판단</dt><dd>두 달을 분리해 신고서와 신고 일정에 연결하는 데이터 구조를 재설계하고, 소득별 세액 계산과 신고서 반영 요건을 정의했습니다.</dd></div>
+        <div><dt>협업</dt><dd>프론트엔드·백엔드 개발자 4명</dd></div>
+        <div class="res"><dt>결과</dt><dd>급여 등록부터 전자신고까지 콘솔 안에서 이었습니다. 고객이 앱에서 결과를 직접 보게 해 파일을 따로 전달하는 일을 줄였습니다.</dd></div>
+      </dl>
+      <p class="go"><a href="../portfolio/index.html#case-3">원천세 신고 자동화 사례 보기</a></p>
+    </section>
+
+    <section class="case">
+      <h4>그 외 주요 업무</h4>
+      <ul class="more">
+        <li><b>연말정산 신규 구축.</b> 콘솔에 없던 기능을 자료 처리, 세액 계산, 전자신고 파일 생성까지 기획했습니다. 신고 기한에 맞춰 실제 신고에 적용했고, 초기 오류와 미지원 예외는 더존과 병행했습니다.</li>
+        <li><b>환급계좌 검증·고객 앱 동기화</b> (2026.07 – 2026.08, 백엔드 1명·프론트엔드 1명, 배포 완료). 예금주와 계좌 확인을 통과한 계좌만 신고서에 반영하도록 기획했습니다.</li>
+        <li><b>납부서 재발급.</b> 납부기한이 바뀌면 손으로 고치던 일을 기존 납부서 취소와 새 발행으로 바꿨습니다.</li>
+        <li><b>공제·감면 이슈 표시.</b> 전문가 확인이 필요한 건을 먼저 보여 주는 검수 화면을 설계했습니다. 화면 설계까지 진행했습니다.</li>
+      </ul>
+    </section>
+
+    <section class="case">
+      <h4>운영과 릴리즈 관리</h4>
+      <ul class="more">
+        <li><b>운영 오류.</b> 콘솔 도입 초기에 쌓인 미처리 오류를 AI로 분류하고, 업무 위험도와 반복 원인을 기준으로 개선 과제를 정리했습니다. 회계법인 팀장단과 주간 미팅을 정례화해 요청과 처리 상태, 다음 일정을 관리했습니다.</li>
+        <li><b>계획.</b> 한 스프린트 앞서 기획하고, 개발팀과 구현 방식, 공수, 의존성을 검토해 다음 범위와 일정을 협의했습니다.</li>
+        <li><b>릴리즈.</b> 배포 5일 전 대상과 환경 점검, 전날 코드 동결과 사전 공지, 배포 직후 최소 15분 확인, 다음 날 결과 공지 순서로 진행했습니다.</li>
+        <li><b>기준 문서.</b> 버전 규칙, 배포 공지 양식, 핫픽스 등급과 최소 검증, 롤백 판단 기준을 문서로 정리했습니다.</li>
+      </ul>
+      <p class="go"><a href="../portfolio/index.html#ops">운영과 릴리즈 관리 자세히 보기</a></p>
+    </section>
+
+    <section class="case">
+      <h4>AI 업무 활용</h4>
+      <ul class="more">
+        <li><b>AI에 맡긴 일.</b> 오류 일괄 분류, 동작하는 프로토타입 제작, 실제 코드와 기획서 대조, 배포 체크리스트와 공지 초안 작성</li>
+        <li><b>직접 판단한 일.</b> AI의 지적을 원문과 세무 규칙에 비춰 확인하고, 맞지 않는 지적은 기각했습니다.</li>
+        <li><b>확인된 사례.</b> 전자신고 대기열 기획서에서 멈춘 작업의 해제 주체와 복구 조건이 빠진 것을 AI 교차 검증으로 찾아, 개발 전에 보완했습니다.</li>
+      </ul>
+      <p class="go"><a href="../portfolio/index.html#ai">AI 업무 활용 자세히 보기</a></p>
+    </section>
+  </article>
+
+  <article class="job" id="smartfood">
+    <div class="jh"><h3>스마트푸드네트웍스㈜</h3><p class="when">2024.12 – 2025.08 (9개월)</p></div>
+    <p class="pos">Product 기획팀 PM</p>
+    <p class="lead">배달앱과 매장 POS의 매출을 한곳에서 보는 서비스 「차별화장부 1.0」을 기획하고 정식 오픈에 참여했습니다.</p>
+
+    <section class="case">
+      <h4>매출 수집 방식 전환과 매출 대조</h4>
+      <p class="meta">2024.12 – 2025.08, 정식 오픈</p>
+      <dl>
+        <div><dt>맥락</dt><dd>매장 기기에 프로그램을 설치해야 했고, 기기가 꺼지면 수집이 멈췄습니다. 값이 달라도 고객 문의를 받고서야 알았습니다.</dd></div>
+        <div><dt>역할·판단</dt><dd>채널 계정을 연결하는 방식을 직접 제안하고 전환을 주도했습니다. 수집 매출이 실제와 맞는지를 핵심으로 보고 값 검증을 최우선으로 진행했습니다.</dd></div>
+        <div><dt>협업</dt><dd>스크래핑 개발자와 채널별 수집 위치, 항목, 방식을 반복해서 협의했습니다.</dd></div>
+        <div class="res"><dt>결과</dt><dd>계정 연결 방식으로 정식 오픈했습니다. 배달 3사 매출과 차이가 나면 담당자가 Slack 알림으로 먼저 확인합니다.</dd></div>
+      </dl>
+      <p class="go"><a href="../portfolio/index.html#case-4">매출 수집 전환과 대조 사례 보기</a></p>
+    </section>
+    <ul class="more">
+      <li><b>채널별 메뉴 통일화.</b> 배달앱마다 다른 메뉴명을 유사도와 키워드로 묶는 기준을 설계해, 메뉴 실적을 한 화면에서 비교하게 했습니다.</li>
+      <li><b>리뷰 답글·입금 예정액 조회 기획.</b> 배달 3사 리뷰 통합 조회, 답글 초안, 입금 예정액 조회를 기획했습니다. 답글 초안 기능은 출시 전입니다.</li>
+    </ul>
+  </article>
+
+  <article class="job" id="sechingu">
+    <div class="jh"><h3>㈜세친구</h3><p class="when">2022.03 – 2024.11 (2년 9개월)</p></div>
+    <p class="pos">R&amp;D팀 팀장·선임연구원</p>
+    <p class="lead">소상공인 회계 자동화와 상권분석 서비스의 기획, 출시, 운영을 맡았습니다. R&amp;D팀 팀장으로 PM 역할을 시작했습니다.</p>
+
+    <section class="case">
+      <h4>상권분석 서비스 Sogul</h4>
+      <p class="meta">2022 – 2023.07, 웹·앱</p>
+      <dl>
+        <div><dt>맥락</dt><dd>예비 창업자가 지역별 매출과 유동인구를 비교할 근거가 부족했습니다.</dd></div>
+        <div><dt>역할·판단</dt><dd>비교 지표를 정의했습니다. 매출이 좋은 동을 먼저 찾고, 유동인구, 음식점 수, 거주인구가 ±20% 안에서 비슷한 동을 후보로 뽑는 추천 기준을 설계했습니다.</dd></div>
+        <div><dt>협업</dt><dd>상권분석 4명, 권리금·수익성 기능 5명 프로젝트. 분석 과정은 FigJam으로 공유했습니다.</dd></div>
+        <div class="res"><dt>결과</dt><dd>상권 비교 지표와 입지 정보를 웹·앱으로 제공했고, 권리금과 수익성을 앱에서 조회하도록 구성했습니다.</dd></div>
+      </dl>
+      <p class="go"><a href="../portfolio/index.html#case-5">상권분석 Sogul 사례 보기</a></p>
+    </section>
+    <ul class="more">
+      <li><b>자동장부</b> (2022.03 – 2022.12, 5명). 홈택스·은행·카드 자료 수집, 계정과목 추천, 자동 분개 규칙을 설계해 건별 입력을 줄였습니다. 일일 마감, 직원 관리, 전자근로계약도 기획했습니다.</li>
+      <li><b>매장·투자자 실적관리</b> (2023.08 – 2024.04, 4명). 같은 매장 데이터를 운영자용 점검 화면과 투자자용 실적 리포트로 나눠 제공했습니다.</li>
+      <li><b>외부 제휴 제안</b> (2024.04 – 2024.09). 다날, FC다움, 배달의민족, 토스, SK엠앤서비스별 협업 모델을 설계하고 제안서를 작성했습니다. 제안까지 진행했습니다.</li>
+    </ul>
+  </article>
+
+  <article class="job" id="douzone">
+    <div class="jh"><h3>더존비즈온</h3><p class="when">2017.04 – 2022.02 (4년 11개월)</p></div>
+    <p class="pos">플랫폼사업부문 과장, 서비스기획·PM 병행</p>
+    <p class="lead">신고와 결산 실무를 바탕으로 ERP 기획으로 직무를 바꿨습니다. 개발 일정과 구현 범위 조율, QA 체크리스트, Jira 이슈 관리, 스프린트 운영을 함께 맡았습니다.</p>
+
+    <section class="case">
+      <h4>WEHAGO 관리자 정산 프로그램</h4>
+      <p class="meta">2019.01 – 2020.06, 프로젝트 팀 7명</p>
+      <dl>
+        <div><dt>맥락</dt><dd>주문, 매출, 수수료 자료를 파일로 직접 비교하며 결산 차이와 누락을 찾았습니다.</dd></div>
+        <div><dt>역할·판단</dt><dd>PG 프로세스와 대조 기준을 정의하고, 차이를 확인·처리한 뒤 월 마감과 회계처리로 이어지는 흐름을 설계했습니다.</dd></div>
+        <div><dt>협업</dt><dd>7명 프로젝트에서 서비스기획과 PM 역할을 병행했습니다.</dd></div>
+        <div class="res"><dt>결과</dt><dd>파일 직접 비교를 업로드 기반 자동 검증으로 바꾸고, 검증부터 월 마감까지 연결했습니다.</dd></div>
+      </dl>
+      <p class="go"><a href="../portfolio/index.html#case-6">WEHAGO 정산 사례 보기</a></p>
+    </section>
+    <ul class="more">
+      <li><b>세무·급여 클라우드 전환</b> (2017.04 – 2018.12, 4명). 설치형 Smart A의 업무를 WEHAGO로 옮겼습니다. 전표 DB 구조를 파악해 부가가치세 신고서의 조회 조건을 정하고, 금액 차이와 입력 오류를 작성 중에 확인하게 설계했습니다.</li>
+    </ul>
+  </article>
+
+  <article class="job small">
+    <div class="jh"><h3>고덕그린에너지, 경영관리팀</h3><p class="when">2014.12 – 2016.12 (2년 1개월)</p></div>
+    <p>월·연말 결산과 외부감사 자료 작성, 결산 자료 집계 절차 표준화, 월별 예산 집행 보고</p>
+  </article>
+  <article class="job small">
+    <div class="jh"><h3>KD운송그룹, 재무관리1팀</h3><p class="when">2014.01 – 2014.10 (10개월)</p></div>
+    <p>일일 전표 처리, 통장 입출금과 회계 원장의 차액 확인·조정, 전표 작성 기준 정리</p>
+  </article>
+  <article class="job small">
+    <div class="jh"><h3>이승희세무사사무실, 기장·세무신고</h3><p class="when">2011.05 – 2013.11 (2년 7개월)</p></div>
+    <p>법인·개인사업자 기장, 부가가치세·원천세·법인세·종합소득세 신고, 4대보험 신고</p>
+  </article>
+</section>
+
+<section>
+  <h2>도구·학력·자격</h2>
+  <table class="t">
+    <tbody>
+      <tr><th>기획·협업</th><td>Jira, Confluence, Slack, Figma, Notion, Excel, 더존 ERP</td></tr>
+      <tr><th>AI</th><td>Claude Code, MCP, Gemini, ChatGPT</td></tr>
+      <tr><th>학력</th><td>학점은행제 경영학과 졸업(2021.02 – 2022.07), 웅지세무대학 국제회계 졸업(2009.02 – 2011.02)</td></tr>
+      <tr><th>교육</th><td>데이터분석 준전문가 교육과정(2024.08 – 2024.11), GA4 교육과정(2024.05 – 2024.08), 고급 Google 애널리틱스(2024.08)</td></tr>
+      <tr><th>자격</th><td>전산세무 2급, 한국세무사회(2012.12)</td></tr>
+    </tbody>
+  </table>
+</section>
+</main>
+</body>
+</html>

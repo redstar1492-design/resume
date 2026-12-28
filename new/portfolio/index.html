@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>양준영 포트폴리오 · Product Manager</title>
+<style>
+:root{color-scheme:light;--paper:#f4f4f2;--ink:#1c1c1c;--sub:#4b4b50;--mute:#65656b;--line:#d8d8d4;--p:#5143e8;--pl:#e6e3ff;--bar:52px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--bar) + 20px);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;font-size:17px;line-height:1.7;letter-spacing:-.015em;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--p);text-underline-offset:3px}
+h1,h2,h3,p,dl,dd,ol,ul{margin:0}
+ol,ul{padding:0 0 0 1.25em}
+:focus-visible{outline:3px solid var(--p);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:10px 16px;z-index:30}
+.skip:focus{left:8px;top:8px}
+
+.bar{position:sticky;top:0;z-index:20;height:var(--bar);background:var(--ink);color:#fff;display:flex;align-items:center;gap:16px;padding:0 24px;font-size:15px}
+.bar a{color:#fff;font-weight:700;white-space:nowrap}
+.bar .to{margin-left:auto}
+
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:56px}
+.toc{position:sticky;top:calc(var(--bar) + 32px);align-self:start;max-height:calc(100vh - var(--bar) - 48px);overflow:auto;padding:4px 0 20px 4px;font-size:15px;line-height:1.5}
+.toc p{font-weight:700;margin:20px 0 6px}
+.toc p:first-child{margin-top:0}
+.toc a{display:block;color:var(--sub);text-decoration:none;padding:5px 0}
+.toc a:hover{color:var(--p);text-decoration:underline}
+.mtoc{display:none}
+main{min-width:0;padding-bottom:88px}
+
+.intro{padding:60px 0 0}
+.who{font-weight:700}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.28;letter-spacing:-.045em;margin-top:10px}
+.txt{margin-top:18px;max-width:640px;color:var(--sub)}
+.span{display:flex;gap:3px;margin-top:26px}
+.span div{background:var(--pl);padding:12px 16px;min-width:0}
+.span div:last-child{background:var(--p);color:#fff}
+.span b{display:block;font-size:20px;line-height:1.35}
+.span span{display:block;font-size:15px;line-height:1.5}
+.note{margin-top:8px;color:var(--sub);font-size:16px}
+
+.block{padding-top:72px}
+h2{font-size:30px;line-height:1.35;letter-spacing:-.035em}
+.picks{list-style:none;padding:0;margin-top:20px;border-top:2px solid var(--ink)}
+.picks a{display:grid;grid-template-columns:36px minmax(0,1fr) minmax(0,1fr);gap:2px 20px;padding:18px 6px;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+.picks a:hover{background:#fff}
+.picks i{font-style:normal;font-size:21px;font-weight:700;color:var(--p);line-height:1.45}
+.picks b{display:block;font-size:19px;line-height:1.45}
+.picks small{display:block;color:var(--mute);font-size:15px}
+
+.case{padding-top:84px}
+.no{color:var(--p);font-weight:700}
+.case h2{font-size:clamp(26px,3.2vw,36px);letter-spacing:-.04em}
+.sum{font-size:20px;line-height:1.55;margin-top:8px;font-weight:600}
+.meta{margin-top:8px;color:var(--mute);font-size:16px}
+.five{margin-top:24px;background:#fff;border-radius:10px;padding:8px 28px}
+.five>div{display:grid;grid-template-columns:88px minmax(0,1fr);gap:20px;padding:16px 0;border-top:1px solid #e8e8e4}
+.five>div:first-child{border-top:0}
+.five dt{font-weight:700;color:var(--mute)}
+.five .res dt{color:var(--p)}
+.five .res dd{font-weight:700;font-size:18.5px;line-height:1.6}
+h3{font-size:21px;line-height:1.45;letter-spacing:-.025em;margin-top:38px}
+h3+p,.gap{margin-top:12px}
+.steps{margin-top:12px}
+.steps li{margin-top:8px}
+.steps li::marker{color:var(--p);font-weight:700}
+.back{margin-top:20px;font-size:16px}
+
+.flow{list-style:none;padding:0;margin:20px 0 0;display:flex;gap:26px}
+.flow li{flex:1;position:relative;background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 8px;text-align:center;font-size:15px;line-height:1.45;display:flex;align-items:center;justify-content:center}
+.flow li+li::before{content:"→";position:absolute;left:-21px;top:50%;transform:translateY(-50%);color:var(--mute)}
+.flow .key{background:var(--p);border-color:var(--p);color:#fff;font-weight:700}
+
+.t{width:100%;border-collapse:collapse;margin-top:16px;font-size:16px;line-height:1.55}
+.t th,.t td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid var(--line)}
+.t thead th{border-bottom:2px solid var(--ink);font-size:15px;color:var(--sub)}
+.t tbody th{font-weight:600}
+.t .af{font-weight:700}
+
+.item{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:2px 28px;padding:18px 0;border-bottom:1px solid var(--line)}
+.item b{display:block;font-size:18px;line-height:1.45}
+.item small{display:block;font-size:15px;color:var(--mute);line-height:1.55}
+.foot{margin-top:72px;padding-top:22px;border-top:2px solid var(--ink);display:flex;flex-wrap:wrap;gap:6px 24px}
+
+@media (max-width:900px){
+  body{font-size:16.5px}
+  .bar{padding:0 16px;gap:12px}
+  .wrap{display:block;padding:0 20px}
+  .toc{display:none}
+  .mtoc{display:block;margin-top:28px;background:#fff;border:1px solid var(--line);border-radius:8px}
+  .mtoc summary{cursor:pointer;padding:13px 16px;font-weight:700}
+  .mtoc a{display:block;padding:11px 16px;border-top:1px solid #ececE8;text-decoration:none;color:var(--ink)}
+  .intro{padding-top:38px}
+  .span{flex-direction:column}
+  .span div{flex:none!important}
+  .block{padding-top:56px}
+  .picks a{grid-template-columns:28px minmax(0,1fr)}
+  .picks a>:last-child{grid-column:2}
+  .case{padding-top:64px}
+  .sum{font-size:18px}
+  .five{padding:4px 18px}
+  .five>div{grid-template-columns:minmax(0,1fr);gap:2px;padding:13px 0}
+  .flow{flex-direction:column;gap:24px}
+  .flow li+li::before{content:"↓";left:50%;top:-25px;transform:translateX(-50%)}
+  .t,.t tbody,.t tr,.t th,.t td{display:block}
+  .t thead{display:none}
+  .t tr{padding:12px 0;border-bottom:1px solid var(--line)}
+  .t th,.t td{border:0;padding:2px 0}
+  .t tbody th{font-size:17px}
+  .t td[data-l]::before{content:attr(data-l);display:block;color:var(--mute);font-size:14px;font-weight:400}
+  .item{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+@page{size:A4;margin:14mm 15mm}
+@media print{
+  body{background:#fff;font-size:10pt;line-height:1.5}
+  .bar,.toc,.mtoc,.skip,.back{display:none}
+  .span div,.flow .key{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .wrap{display:block;max-width:none;padding:0}
+  .intro{padding-top:12pt}
+  h1{font-size:20pt}
+  h2{font-size:14.5pt}
+  .case h2{font-size:15pt}
+  h3{font-size:11.5pt;margin-top:13pt}
+  .sum{font-size:11pt;margin-top:3pt}
+  .txt,.note,.meta{margin-top:5pt}
+  .note,.meta,.picks small,.item small,.span span{font-size:9pt}
+  .span{margin-top:9pt;flex-direction:row}
+  .span div{padding:5pt 8pt}
+  .span b,.picks i,.picks b,.item b{font-size:11pt}
+  .picks{margin-top:7pt}
+  .picks a{padding:6pt 0;grid-template-columns:18pt minmax(0,1fr) minmax(0,1fr);gap:1pt 10pt}
+  .block,.case{padding-top:22pt}
+  .five{margin-top:8pt;padding:2pt 10pt;border:1px solid var(--line);border-radius:0}
+  .five>div{grid-template-columns:54pt minmax(0,1fr);gap:8pt;padding:5pt 0}
+  .five .res dd{font-size:10.4pt}
+  .flow{flex-direction:row;gap:16pt;margin-top:9pt}
+  .flow li{font-size:9pt;padding:5pt 4pt}
+  .flow li+li::before{content:"→";left:-13pt;top:50%;transform:translateY(-50%)}
+  .t{margin-top:7pt;font-size:9.5pt}
+  .t th,.t td{padding:4pt 9pt 4pt 0}
+  .t thead th{font-size:9pt}
+  .item{padding:7pt 0;grid-template-columns:140pt minmax(0,1fr)}
+  .foot{margin-top:20pt}
+  h2,h3,.no,.sum,.meta{break-after:avoid;page-break-after:avoid}
+  .five>div,.flow,tr,.item,.steps li,.picks li,.span{break-inside:avoid;page-break-inside:avoid}
+  a{color:var(--ink);text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 가기</a>
+<header class="bar">
+  <a href="#top">양준영</a>
+  <a class="to" href="../resume/index.html">이력서</a>
+</header>
+
+<div class="wrap" id="top">
+<nav class="toc" aria-label="목차">
+  <p>대표 사례</p>
+  <a href="#case-1">1. 재계산 누락 검증</a>
+  <a href="#case-2">2. 전자신고 대기열</a>
+  <a href="#case-3">3. 원천세 신고 자동화</a>
+  <a href="#case-4">4. 매출 수집 전환과 대조</a>
+  <a href="#case-5">5. 상권분석 Sogul</a>
+  <a href="#case-6">6. WEHAGO 정산</a>
+  <p>일하는 방식</p>
+  <a href="#ops">운영과 릴리즈 관리</a>
+  <a href="#ai">AI 업무 활용</a>
+  <p>더 보기</p>
+  <a href="#others">그 외 프로젝트</a>
+  <a href="../resume/index.html">이력서</a>
+</nav>
+
+<main id="main">
+<section class="intro">
+  <p class="who">양준영, Product Manager</p>
+  <h1>신고와 정산처럼 틀리면 안 되는 업무를 제품으로 만들어 왔습니다</h1>
+  <p class="txt">세무·회계 실무에서 출발했습니다. 회계법인용 세무 콘솔, 외식업 매출관리, 소상공인 회계와 상권분석, 클라우드 ERP의 정산을 기획했습니다.</p>
+  <div class="span" role="group" aria-label="경력 구성, 총 15년 2개월">
+    <div style="flex:66"><b>5년 6개월</b><span>세무·회계 실무<br>2011.05 – 2016.12</span></div>
+    <div style="flex:116"><b>9년 8개월</b><span>서비스기획과 PM<br>2017.04 – 2026.11</span></div>
+  </div>
+  <p class="note">총 경력 15년 2개월입니다. 9년 8개월에는 서비스기획자로 일하며 PM을 병행한 기간이 들어 있습니다.</p>
+  <details class="mtoc">
+    <summary>목차</summary>
+    <nav aria-label="목차">
+      <a href="#case-1">1. 재계산 누락 검증</a>
+      <a href="#case-2">2. 전자신고 대기열</a>
+      <a href="#case-3">3. 원천세 신고 자동화</a>
+      <a href="#case-4">4. 매출 수집 전환과 대조</a>
+      <a href="#case-5">5. 상권분석 Sogul</a>
+      <a href="#case-6">6. WEHAGO 정산</a>
+      <a href="#ops">운영과 릴리즈 관리</a>
+      <a href="#ai">AI 업무 활용</a>
+      <a href="#others">그 외 프로젝트</a>
+    </nav>
+  </details>
+</section>
+
+<section class="block" id="picks">
+  <h2>대표 사례 6개</h2>
+  <ol class="picks">
+    <li><a href="#case-1"><i>1</i><span><b>세무신고 재계산 누락 검증</b><small>비즈넵 브릭스웍스, 2026.07 (2주)</small></span><span>재계산이 빠진 신고를 접수 전에 걸러 냄</span></a></li>
+    <li><a href="#case-2"><i>2</i><span><b>홈택스 전자신고 대기열</b><small>비즈넵 브릭스웍스, 2026.07 – 2026.09</small></span><span>앞 신고를 기다리지 않고 다음 신고 등록</span></a></li>
+    <li><a href="#case-3"><i>3</i><span><b>원천세 신고 자동화</b><small>비즈넵 케어프로, 기장팀 소속 기간 2025.08 – 2026.05</small></span><span>고객 자료를 급여 등록부터 전자신고까지 연결</span></a></li>
+    <li><a href="#case-4"><i>4</i><span><b>매출 수집 방식 전환과 매출 대조</b><small>스마트푸드네트웍스, 2024.12 – 2025.08</small></span><span>설치 없는 수집으로 전환해 정식 오픈</span></a></li>
+    <li><a href="#case-5"><i>5</i><span><b>상권분석 서비스 Sogul</b><small>세친구, 2022 – 2023.07</small></span><span>상권 비교 지표와 입지 정보를 웹·앱으로 제공</span></a></li>
+    <li><a href="#case-6"><i>6</i><span><b>WEHAGO 관리자 정산 프로그램</b><small>더존비즈온, 2019.01 – 2020.06</small></span><span>파일 직접 비교를 업로드 기반 자동 검증으로 전환</span></a></li>
+  </ol>
+</section>
+
+<article class="case" id="case-1">
+  <p class="no">사례 1</p>
+  <h2>세무신고 재계산 누락 검증</h2>
+  <p class="sum">재계산이 빠진 신고를 접수 전에 걸러 냅니다.</p>
+  <p class="meta">비즈넵 브릭스웍스, PM, 2026.07, 2주, 배포 완료</p>
+  <dl class="five">
+    <div><dt>맥락</dt><dd>앞 단계 값을 고친 뒤 재계산을 빠뜨리면 신고 금액이 맞지 않을 수 있어, 회계법인에 검토 부담이 있었습니다.</dd></div>
+    <div><dt>역할·판단</dt><dd>신고·마감을 누르는 시점에 시스템이 재계산 여부를 검사하도록 검증 조건과 안내 흐름을 기획했습니다.</dd></div>
+    <div><dt>협업</dt><dd>회계법인 팀장단 주간 미팅에서 현장 불편을 듣고, 개발팀과 2주 범위로 진행했습니다.</dd></div>
+    <div><dt>실행</dt><dd>신고·마감을 누르면 단계별 재계산 상태를 검사합니다. 빠진 단계를 알려 주고 전체 재계산도 바로 실행합니다.</dd></div>
+    <div class="res"><dt>결과</dt><dd>재계산이 빠진 건을 신고·마감 전에 알고 바로잡게 했습니다.</dd></div>
+  </dl>
+  <ol class="flow" aria-label="처리 흐름"><li>앞 단계 값 수정</li><li>신고·마감 클릭</li><li class="key">재계산 여부 검사</li><li>빠진 단계 안내</li><li>재계산 후 신고</li></ol>
+  <h3>네 가지 불편을 위험과 제약으로 비교했습니다</h3>
+  <p>검토 부담이 있던 재계산 누락을 2주 안에 먼저 진행했습니다.</p>
+  <table class="t">
+    <thead><tr><th>불편</th><th>위험</th><th>제약</th><th>진행</th></tr></thead>
+    <tbody>
+      <tr><th>재계산 누락</th><td data-l="위험">신고 전 검토 부담</td><td data-l="제약">단계별 잠금·재계산 구조</td><td data-l="진행" class="af">2주 안에 먼저</td></tr>
+      <tr><th>신고 충돌</th><td data-l="위험">신고 실패, 중복 제출</td><td data-l="제약">계정당 동시 접속 1건</td><td data-l="진행">7월부터</td></tr>
+      <tr><th>계좌 오류</th><td data-l="위험">환급금 미지급</td><td data-l="제약">예금주 확인 API</td><td data-l="진행">7월부터</td></tr>
+      <tr><th>확인 필요 건 찾기</th><td data-l="위험">확인할 건을 놓침</td><td data-l="제약">판단은 세무사·회계사</td><td data-l="진행">화면 설계에 반영</td></tr>
+    </tbody>
+  </table>
+  <p class="back"><a href="../resume/index.html#gnt">이력서에서 비즈넵 경력 보기</a></p>
+</article>
+
+<article class="case" id="case-2">
+  <p class="no">사례 2</p>
+  <h2>홈택스 전자신고 대기열</h2>
+  <p class="sum">바꿀 수 없는 접속 제약을 처리 순서로 풀었습니다.</p>
+  <p class="meta">비즈넵 브릭스웍스, PM, 2026.07 – 2026.09, 운영 적용</p>
+  <dl class="five">
+    <div><dt>맥락</dt><dd>홈택스는 계정당 1건만 접속됩니다. 여러 담당자가 같은 계정을 쓰면 신고가 충돌하고, 다시 넣다가 두 번 제출될 위험이 있었습니다.</dd></div>
+    <div><dt>역할·판단</dt><dd>중복 제출이 기다리는 불편보다 크다고 봤습니다. 응답이 불명확하면 자동으로 다시 보내지 않고, 담당자가 확인한 뒤 해제하는 기준을 정했습니다.</dd></div>
+    <div><dt>협업</dt><dd>백엔드 2명, 프론트엔드 1명</dd></div>
+    <div><dt>실행</dt><dd>신고 파일에 계정이 고정되는 제약을 실제 코드에서 확인했습니다. 같은 계정은 순서대로, 다른 계정은 동시에 처리하도록 설계했습니다.</dd></div>
+    <div class="res"><dt>결과</dt><dd>앞 신고가 끝나기를 기다리지 않고 다음 신고를 등록합니다.</dd></div>
+  </dl>
+  <ol class="flow" aria-label="처리 흐름"><li>신고 요청 등록</li><li class="key">계정별 대기열</li><li>순서대로 제출</li><li>응답 확인</li><li>불명확하면 담당자 확인</li></ol>
+  <h3>정한 처리 기준</h3>
+  <ol class="steps">
+    <li><b>같은 계정.</b> 앞 건의 검증과 신고가 끝난 뒤 다음 건을 보냅니다.</li>
+    <li><b>다른 계정.</b> 서로 기다리지 않고 동시에 처리합니다.</li>
+    <li><b>응답이 불명확한 건.</b> 자동으로 다시 보내지 않고, 담당자가 확인한 뒤 해제합니다.</li>
+    <li><b>처리 중 멈춘 작업.</b> 누가 어떤 조건에서 해제하는지 빠져 있던 것을 개발 전에 보완했습니다. 이 누락은 <a href="#ai">AI 교차 검증</a>으로 찾았습니다.</li>
+  </ol>
+  <p class="back"><a href="../resume/index.html#gnt">이력서에서 비즈넵 경력 보기</a></p>
+</article>
+
+<article class="case" id="case-3">
+  <p class="no">사례 3</p>
+  <h2>원천세 신고 자동화</h2>
+  <p class="sum">고객 자료가 신고까지 이어지도록 데이터 구조부터 고쳤습니다.</p>
+  <p class="meta">비즈넵 케어프로, PM, 기장팀 소속 기간 2025.08 – 2026.05</p>
+  <dl class="five">
+    <div><dt>맥락</dt><dd>고객이 앱에 올린 자료를 담당자가 콘솔에 다시 입력했습니다. 소득이 속한 달과 지급한 달은 한 값으로 관리됐습니다.</dd></div>
+    <div><dt>역할·판단</dt><dd>두 달을 분리해 신고서와 신고 일정에 연결하는 데이터 구조를 재설계하고, 소득별 세액 계산과 신고서 반영 요건을 정의했습니다.</dd></div>
+    <div><dt>협업</dt><dd>프론트엔드·백엔드 개발자 4명</dd></div>
+    <div><dt>실행</dt><dd>급여 등록, 세액 계산, 신고서, 전자신고를 콘솔 안에서 이었습니다.</dd></div>
+    <div class="res"><dt>결과</dt><dd>자료를 건별로 다시 입력하던 절차를 개선했습니다. 고객이 앱에서 결과를 직접 보게 해 파일을 따로 전달하는 일도 줄였습니다.</dd></div>
+  </dl>
+  <ol class="flow" aria-label="처리 흐름"><li>고객 앱 자료</li><li class="key">귀속월·지급월 분리</li><li>세액 계산</li><li>신고서 반영</li><li>전자신고</li><li>고객 앱 조회</li></ol>
+  <h3>손이 가던 곳을 이렇게 바꿨습니다</h3>
+  <table class="t">
+    <thead><tr><th>업무</th><th>전</th><th>후</th></tr></thead>
+    <tbody>
+      <tr><th>자료 입력</th><td data-l="전">담당자가 건별로 다시 입력</td><td data-l="후" class="af">고객 앱 자료를 급여 등록에 재사용</td></tr>
+      <tr><th>귀속월·지급월</th><td data-l="전">한 값으로 관리</td><td data-l="후" class="af">나눠 관리하고 신고서·신고 일정에 연결</td></tr>
+      <tr><th>4대보험 고지액</th><td data-l="전">EDI에서 따로 확인</td><td data-l="후" class="af">급여에 반영하는 요건 정의</td></tr>
+      <tr><th>결과 전달</th><td data-l="전">홈택스에서 받아 따로 전달</td><td data-l="후" class="af">고객이 앱에서 조회</td></tr>
+    </tbody>
+  </table>
+  <p class="back"><a href="../resume/index.html#gnt">이력서에서 비즈넵 경력 보기</a></p>
+</article>
+
+<article class="case" id="case-4">
+  <p class="no">사례 4</p>
+  <h2>매출 수집 방식 전환과 매출 대조</h2>
+  <p class="sum">설치 없이 모으고, 실제 매출과 맞는지 확인했습니다.</p>
+  <p class="meta">스마트푸드네트웍스 차별화장부 1.0, PM, 2024.12 – 2025.08, 정식 오픈</p>
+  <dl class="five">
+    <div><dt>맥락</dt><dd>매장 기기에 프로그램을 설치해야 했고, 기기가 꺼지면 수집이 멈췄습니다. 값이 달라도 고객 문의를 받고서야 알았습니다.</dd></div>
+    <div><dt>역할·판단</dt><dd>채널 계정을 연결하는 방식을 직접 제안하고 전환을 주도했습니다. 수집 매출이 실제와 맞는지를 핵심으로 보고 값 검증을 최우선으로 진행했습니다.</dd></div>
+    <div><dt>협업</dt><dd>스크래핑 개발자와 채널별 수집 위치, 항목, 방식을 반복해서 협의했습니다.</dd></div>
+    <div><dt>실행</dt><dd>계정 연결 온보딩을 설계했습니다. 배달 3사의 실제 매출을 매장·날짜·채널별로 대조하고, 차액이 나면 Slack으로 담당자에게 알리게 했습니다.</dd></div>
+    <div class="res"><dt>결과</dt><dd>계정 연결 방식으로 정식 오픈했습니다. 수집 차이는 담당자가 알림으로 먼저 확인합니다.</dd></div>
+  </dl>
+  <ol class="flow" aria-label="처리 흐름"><li>채널 계정 연결</li><li>매출 수집</li><li class="key">실제 매출과 대조</li><li>차액 알림</li><li>담당자 확인·안내</li></ol>
+  <h3>수집과 확인이 이렇게 바뀌었습니다</h3>
+  <table class="t">
+    <thead><tr><th>구분</th><th>전</th><th>후</th></tr></thead>
+    <tbody>
+      <tr><th>시작</th><td data-l="전">매장 PC·POS에 설치</td><td data-l="후" class="af">채널 계정 연결</td></tr>
+      <tr><th>수집</th><td data-l="전">기기가 켜져 있을 때만</td><td data-l="후" class="af">설치와 기기 가동 없이</td></tr>
+      <tr><th>차이 발견</th><td data-l="전">고객 문의로 뒤늦게</td><td data-l="후" class="af">담당자가 알림으로 먼저</td></tr>
+    </tbody>
+  </table>
+  <p class="back"><a href="../resume/index.html#smartfood">이력서에서 스마트푸드네트웍스 경력 보기</a></p>
+</article>
+
+<article class="case" id="case-5">
+  <p class="no">사례 5</p>
+  <h2>상권분석 서비스 Sogul</h2>
+  <p class="sum">창업할 동네를 숫자로 비교하게 했습니다.</p>
+  <p class="meta">세친구, R&amp;D팀 팀장·선임연구원, 2022 – 2023.07, 웹·앱</p>
+  <dl class="five">
+    <div><dt>맥락</dt><dd>예비 창업자가 지역별 매출과 유동인구를 비교할 근거가 부족했습니다.</dd></div>
+    <div><dt>역할·판단</dt><dd>비교 지표를 정의하고, 매출이 좋은 동과 조건이 비슷한 동을 후보로 뽑는 추천 기준을 설계했습니다.</dd></div>
+    <div><dt>협업</dt><dd>상권분석 4명, 권리금·수익성 기능 5명 프로젝트. 분석 과정은 FigJam으로 공유했습니다.</dd></div>
+    <div><dt>실행</dt><dd>지도, 검색, 필터 화면과 추천 관리자 화면을 기획했습니다. 홈택스 매출을 불러오는 권리금 간편조회와 수익성 보고서도 기획했습니다.</dd></div>
+    <div class="res"><dt>결과</dt><dd>상권 비교 지표와 입지 정보를 웹·앱으로 제공했습니다.</dd></div>
+  </dl>
+  <ol class="flow" aria-label="추천 흐름"><li>브랜드 선택</li><li>월평균 매출 우수동</li><li class="key">±20% 안의 후보동</li><li>연령대 밀집 판단</li></ol>
+  <h3>추천 기준을 단계로 나눴습니다 (2022.12)</h3>
+  <ol class="steps">
+    <li><b>우수동.</b> 브랜드를 고르면 매장이 있는 동을 월평균 매출 순으로 보여 줍니다.</li>
+    <li><b>후보동.</b> 유동인구, 음식점 수, 거주인구, 연령대별 인구가 우수동과 각각 ±20% 안인 동만 남깁니다.</li>
+    <li><b>연령대 밀집.</b> 선택한 동의 연령대별 거주인구 비율을 전국 비율로 나눠 판단합니다.</li>
+  </ol>
+  <h3>창업 뒤에는 수익성을 확인하게 했습니다 (2023.01 – 2023.07)</h3>
+  <p>간편인증으로 사업장 매출을 불러와 총매출, 창업비용 대비 순수익, 손익분기까지 남은 기간을 보여 주는 보고서를 기획했습니다.</p>
+  <p class="back"><a href="../resume/index.html#sechingu">이력서에서 세친구 경력 보기</a></p>
+</article>
+
+<article class="case" id="case-6">
+  <p class="no">사례 6</p>
+  <h2>WEHAGO 관리자 정산 프로그램</h2>
+  <p class="sum">결제부터 회계처리까지 정산을 한 흐름으로 설계했습니다.</p>
+  <p class="meta">더존비즈온, 서비스기획·PM 병행, 2019.01 – 2020.06, 프로젝트 팀 7명</p>
+  <dl class="five">
+    <div><dt>맥락</dt><dd>주문, 매출, 수수료 자료를 파일로 직접 비교하며 결산 차이와 누락을 찾았습니다.</dd></div>
+    <div><dt>역할·판단</dt><dd>PG 프로세스와 대조 기준을 정의하고, 차이를 확인·처리한 뒤 월 마감과 회계처리로 이어지는 흐름을 설계했습니다.</dd></div>
+    <div><dt>협업</dt><dd>서비스기획과 PM 역할을 병행하며 개발 일정과 구현 범위를 조율하고, QA 체크리스트와 Jira 이슈를 관리했습니다.</dd></div>
+    <div><dt>실행</dt><dd>결제, 정기결제, 미납, 취소·환불, PG 데이터 교환 모니터링, 정산 대조, 월 마감 화면과 절차를 기획했습니다.</dd></div>
+    <div class="res"><dt>결과</dt><dd>파일 직접 비교를 업로드 기반 자동 검증으로 바꾸고, 검증부터 월 마감까지 연결했습니다.</dd></div>
+  </dl>
+  <ol class="flow" aria-label="처리 흐름"><li>결제·정기결제</li><li>PG 데이터 교환</li><li class="key">정산 대조</li><li>차이 확인·처리</li><li>월 마감</li><li>회계처리</li></ol>
+  <h3>단계마다 화면과 절차를 설계했습니다</h3>
+  <table class="t">
+    <thead><tr><th>단계</th><th>막히는 지점</th><th>설계한 것</th></tr></thead>
+    <tbody>
+      <tr><th>결제·정기결제</th><td data-l="막히는 지점">플랜, 결제수단, 납부주기가 제각각</td><td data-l="설계한 것">조건별 결제·플랜 조회</td></tr>
+      <tr><th>미납</th><td data-l="막히는 지점">얼마나 쌓이는지 보이지 않음</td><td data-l="설계한 것">미납 조회, 미납금액 추이</td></tr>
+      <tr><th>PG 데이터 교환</th><td data-l="막히는 지점">빠지거나 늦어도 알기 어려움</td><td data-l="설계한 것">PG 프로세스 정의, 교환 모니터링</td></tr>
+      <tr><th>정산 대조</th><td data-l="막히는 지점">파일을 직접 비교</td><td data-l="설계한 것">자료를 올려 차이 검증, 취소·환불 반영</td></tr>
+      <tr><th>월 마감·회계처리</th><td data-l="막히는 지점">차이가 남으면 결산이 틀어짐</td><td data-l="설계한 것">차이 확인·처리 후 마감, 회계처리 연결</td></tr>
+    </tbody>
+  </table>
+  <p class="back"><a href="../resume/index.html#douzone">이력서에서 더존비즈온 경력 보기</a></p>
+</article>
+
+<section class="block" id="ops">
+  <h2>운영과 릴리즈 관리</h2>
+  <p class="note">지엔터프라이즈 비즈넵에서 요구사항 협의부터 개발, QA, 배포까지 2주 스프린트로 일정과 릴리즈를 관리했습니다.</p>
+  <h3>쌓인 오류를 상시 관리로 바꿨습니다</h3>
+  <p>콘솔 도입 초기에 쌓인 미처리 오류를 AI로 분류하고, 업무 위험도와 반복 원인을 기준으로 개선 과제를 정리했습니다. 회계법인 팀장단과 주간 미팅을 정례화해 요청과 처리 상태, 다음 일정을 관리했습니다.</p>
+  <h3>브릭스웍스 마일스톤, 2026년</h3>
+  <table class="t">
+    <thead><tr><th>기능</th><th>기간</th><th>상태</th></tr></thead>
+    <tbody>
+      <tr><th>재계산 누락 검증</th><td data-l="기간">7월, 2주</td><td data-l="상태">배포 완료</td></tr>
+      <tr><th>환급계좌 검증·고객 앱 동기화</th><td data-l="기간">7월 – 8월</td><td data-l="상태">배포 완료</td></tr>
+      <tr><th>전자신고 대기열</th><td data-l="기간">7월 – 9월</td><td data-l="상태">운영 적용</td></tr>
+    </tbody>
+  </table>
+  <h3>릴리즈마다 같은 순서로 확인했습니다</h3>
+  <p>한 스프린트 앞서 기획하고, 개발팀과 구현 방식, 공수, 의존성을 검토해 다음 범위와 일정을 협의했습니다.</p>
+  <table class="t">
+    <thead><tr><th>시점</th><th>진행한 일</th></tr></thead>
+    <tbody>
+      <tr><th>배포 5일 전</th><td>대상 티켓과 버전 정리, 운영 환경과의 데이터·설정·권한 차이 점검</td></tr>
+      <tr><th>배포 전날</th><td>코드 동결, 추가 건 이월, 사전 공지, 롤백 조건과 담당자 정리</td></tr>
+      <tr><th>배포 직후</th><td>최소 15분간 오류, 응답, 배치와 핵심 흐름 확인</td></tr>
+      <tr><th>다음 날</th><td>결과 공지 후 티켓과 릴리즈 종료</td></tr>
+    </tbody>
+  </table>
+  <p class="gap">버전 규칙, 배포 공지 양식, 핫픽스 등급과 최소 검증, 롤백 판단 기준은 릴리즈 관리 문서로 정리했습니다.</p>
+</section>
+
+<section class="block" id="ai">
+  <h2>AI 업무 활용</h2>
+  <p class="note">AI에는 분류, 초안, 대조를 맡기고, 받아들일지는 원문과 세무 규칙에 비춰 직접 판단했습니다.</p>
+  <table class="t">
+    <thead><tr><th>업무</th><th>AI에 맡긴 일</th><th>직접 판단한 일</th></tr></thead>
+    <tbody>
+      <tr><th>오류 분류</th><td data-l="AI에 맡긴 일">쌓인 미처리 오류 일괄 분류</td><td data-l="직접 판단한 일">위험도와 반복 원인을 기준으로 개선 과제 정리</td></tr>
+      <tr><th>범위 협의</th><td data-l="AI에 맡긴 일">Gemini·Claude로 동작하는 프로토타입 제작</td><td data-l="직접 판단한 일">개발팀·회계법인과 화면과 구현 범위 협의</td></tr>
+      <tr><th>기획 검증</th><td data-l="AI에 맡긴 일">Claude Code로 실제 코드와 기획서의 데이터, 권한, 예외 대조</td><td data-l="직접 판단한 일">지적이 맞는지 확인하고, 본문의 예외를 놓친 지적은 기각</td></tr>
+      <tr><th>배포 준비</th><td data-l="AI에 맡긴 일">MCP로 Jira·Confluence·Slack의 체크리스트와 공지 초안 작성</td><td data-l="직접 판단한 일">내용 확인과 최종 발송</td></tr>
+    </tbody>
+  </table>
+  <h3>확인된 사례</h3>
+  <p>전자신고 대기열 기획서에서 멈춘 작업의 해제 주체와 복구 조건이 빠진 것을 AI 교차 검증으로 찾아, 개발 전에 보완했습니다. <a href="#case-2">전자신고 대기열 사례</a></p>
+</section>
+
+<section class="block" id="others">
+  <h2>그 외 프로젝트</h2>
+  <h3>지엔터프라이즈 비즈넵</h3>
+  <div class="item"><div><b>연말정산 신규 구축</b><small>케어프로</small></div><p>콘솔에 없던 기능을 자료 처리, 세액 계산, 전자신고 파일 생성까지 기획했습니다. 신고 기한에 맞춰 실제 신고에 적용했고, 초기 오류와 미지원 예외는 더존과 병행했습니다.</p></div>
+  <div class="item"><div><b>환급계좌 검증·고객 앱 동기화</b><small>브릭스웍스, 2026.07 – 2026.08<br>백엔드 1명, 프론트엔드 1명</small></div><p>예금주와 계좌 확인을 통과한 계좌만 신고서에 반영하도록 기획했습니다. 배포 뒤 고객 앱과 콘솔을 양방향으로 동기화했습니다.</p></div>
+  <div class="item"><div><b>납부서 재발급</b><small>케어프로</small></div><p>납부기한이 바뀌면 손으로 고치던 일을 기존 납부서 취소와 새 발행으로 바꿨습니다.</p></div>
+  <div class="item"><div><b>공제·감면 이슈 표시</b><small>브릭스웍스, 화면 설계까지</small></div><p>규칙으로 판단할 조건과 전문가가 확인할 조건을 나누고, 확인이 필요한 건을 먼저 보여 주는 검수 화면을 설계했습니다.</p></div>
+
+  <h3>스마트푸드네트웍스 차별화장부</h3>
+  <div class="item"><div><b>채널별 메뉴 통일화</b></div><p>배달앱마다 다른 메뉴명을 유사도와 키워드로 묶는 기준을 설계해, 메뉴 실적을 한 화면에서 비교하게 했습니다.</p></div>
+  <div class="item"><div><b>리뷰 답글·입금 예정액 조회 기획</b></div><p>배달 3사 리뷰 통합 조회, 답글 초안, 입금 예정액 조회를 기획했습니다. 답글 초안 기능은 출시 전입니다.</p></div>
+
+  <h3>세친구</h3>
+  <div class="item"><div><b>자동장부</b><small>2022.03 – 2022.12, 5명</small></div><p>홈택스·은행·카드 자료 수집, 계정과목 추천, 자동 분개 규칙을 설계해 건별 입력을 줄였습니다. 일일 마감, 직원 관리, 전자근로계약도 기획했습니다.</p></div>
+  <div class="item"><div><b>매장·투자자 실적관리</b><small>2023.08 – 2024.04, 4명</small></div><p>같은 매장 데이터를 운영자용 점검 화면과 투자자용 실적 리포트로 나눠 제공했습니다.</p></div>
+  <div class="item"><div><b>외부 제휴 제안</b><small>2024.04 – 2024.09, 제안까지</small></div><p>다날, FC다움, 배달의민족, 토스, SK엠앤서비스별 협업 모델을 설계하고 제안서를 작성했습니다.</p></div>
+
+  <h3>더존비즈온 WEHAGO</h3>
+  <div class="item"><div><b>세무·급여 클라우드 전환</b><small>2017.04 – 2018.12, 4명</small></div><p>설치형 Smart A의 업무를 WEHAGO로 옮겼습니다. 전표 DB 구조를 파악해 부가가치세 신고서의 조회 조건을 정하고, 금액 차이와 입력 오류를 작성 중에 확인하게 설계했습니다.</p></div>
+</section>
+
+<footer class="foot"><b>양준영</b><a href="../resume/index.html">이력서 보기</a><a href="#top">맨 위로</a></footer>
+</main>
+</div>
+</body>
+</html>
